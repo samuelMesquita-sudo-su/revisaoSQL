@@ -37,17 +37,30 @@ UPDATE TBCLIENTE SET CIDADE = 'TUBARÃO' WHERE ID_CLIENTE = 1;
 
 UPDATE TBPRODUTO SET PRECO = 1000 WHERE PESO > 10;
 
-select * from tbproduto;
+DELETE FROM TBPRODUTO WHERE CDPRODUTO = 1;
+
+DELETE FROM TBCLIENTE WHERE CIDADE = 'Joinville';
+
+SELECT * FROM TBPRODUTO ORDER BY PRECO ASC;
+
+SELECT * FROM TBCLIENTE ORDER BY NOME DESC;
+
+SELECT SUM(PRECO) FROM TBPRODUTO;
+
+SELECT CIDADE, COUNT(*) FROM TBCLIENTE GROUP BY CIDADE;
 
 
-/*ADICIONAR CLIENTE -
+
+/*
+ADICIONAR CLIENTE -
 ADICIONAR ESTOQUE -
 Atualize/Altere a cidade do cliente com id 1 -
-Atualize/Altere todos preços dos produtos com peso maior 10
-Delete o produto do id 1
-Delete todos os clientes de uma cidade específica
-Liste todos os produtos ordenados por preço
-Liste todos os clientes em ordem alfabética de nome (decrescente)
-Mostre a soma dos preços dos produtos
-Conte quantos clientes existem por cidade*/
+Atualize/Altere todos preços dos produtos com peso maior 10 -
+Delete o produto do id 1 -
+Delete todos os clientes de uma cidade específica -
+Liste todos os produtos ordenados por preço -
+Liste todos os clientes em ordem alfabética de nome (decrescente) -
+Mostre a soma dos preços dos produtos -
+Conte quantos clientes existem por cidade
+*/
 
